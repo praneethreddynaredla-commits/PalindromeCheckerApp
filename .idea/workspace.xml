@@ -5,7 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2526630e-cf5b-49d4-b5bf-c5a3fefd99e0" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/App/src/UseCase3PalindromeCheckerApp.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,6 +33,8 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.UseCase2PalindromeCheckerApp.executor": "Run",
+    "Application.UseCase3PalindromeCheckerApp.executor": "Run",
+    "Application.UseCase3PalindromeCheckerApp.java.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -44,6 +46,20 @@
     "project.structure.side.proportion": "0.2"
   }
 }]]></component>
+  <component name="RunManager">
+    <configuration name="UseCase3PalindromeCheckerApp" type="Application" factoryName="Application" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="UseCase3PalindromeCheckerApp" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UseCase3PalindromeCheckerApp.java" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="UseCase3PalindromeCheckerApp" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="2526630e-cf5b-49d4-b5bf-c5a3fefd99e0" name="Changes" comment="" />
